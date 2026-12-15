@@ -13,22 +13,12 @@ drive_dates[,model := relevel(model, ref=ref_level)]
 cox_model <- drive_dates[,survival::coxph(survival::Surv(time=days, failed) ~ 1 + model, x=T)]
 
 
-# Extract cox model coefficients
-# These coefficients are "hazard ratios".  Lower hazard is better
-cf <- summary(cox_model)
-cf <- data.table::data.table(
-  model=row.names(coef(cf)),
-  coef(cf),
-  cf$conf.int[,c('lower .95', 'upper .95')]
-)
-stopifnot(sum(duplicated(names(cf)))==0)
-cf[,model := gsub('model', '', model, fixed=T)]
-cf <- cf[order(`upper .95`, coef),]
+# One row per model, the reference level included: it has no coefficient of its own
+cf <- data.table::data.table(model = levels(drive_dates$model))
 
 # Calculate median survival and 5 year survival per model
 CONF_LEVEL = .95
-newdata_all_models <- data.table::data.table(model = cf[['model']])
-cox_surv_curves <- survival::survfit(cox_model, conf.int = CONF_LEVEL, newdata = newdata_all_models, conf.type = "logit")
+cox_surv_curves <- survival::survfit(cox_model, conf.int = CONF_LEVEL, newdata = cf, conf.type = "logit")
 quantiles_surv <- quantile(cox_surv_curves, .03)  # 3% survival quantile
 surv_5_year <- summary(cox_surv_curves, conf.int = CONF_LEVEL, times = 365.25 * 5)  # 5-year survival
 cf[, years_97pct := quantiles_surv$lower / 365.25]
