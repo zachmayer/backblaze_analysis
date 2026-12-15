@@ -43,9 +43,9 @@ of drive failures, but I don’t like their approach for 2 reasons:
 I chose to order the drives by their expected 5 year survival rate. I
 calculated a 95% confidence interval on the 5-year survival rate, and I
 used that interval to sort the drives. Based on this analysis, the wdc
-hms5c4040ale640 is the most reliable model in our data, with an
-estimated 5-year survival rate that is at least 97.48%. (In other words
-we are 95% confident that at least 97.48% of the wdc hms5c4040ale640’s
+hms5c4040ble640 is the most reliable model in our data, with an
+estimated 5-year survival rate that is at least 98.19%. (In other words
+we are 95% confident that at least 98.19% of the wdc hms5c4040ble640’s
 will last at least 5 years).
 
 Here are the top drives from this analysis, by size. (for example, many
@@ -54,7 +54,7 @@ I’m only showing the single best model in this size range).
 
 | model | capacity_tb | N | drive_days | failures | years_97pct | surv_5yr_lo | surv_5yr | surv_5yr_hi |
 |:---|:---|---:|---:|---:|:---|:---|:---|:---|
-| wdc hms5c4040ale640 | 04 | 8716 | 18335148 | 254 | 5.6 | 97.48% | 97.77% | 98.03% |
+| wdc hms5c4040ble640 | 04 | 16348 | 41817671 | 455 | 7.0 | 98.19% | 98.35% | 98.49% |
 | wdc wuh721414ale6l4 | 14 | 8871 | 17929867 | 271 | 5.1 | 97.12% | 97.44% | 97.72% |
 | wdc huh721212ale600 | 12 | 2697 | 6624805 | 111 | 4.9 | 96.90% | 97.42% | 97.85% |
 | wdc wuh721816ale6l4 | 16 | 27410 | 33471365 | 542 | 4.4 | 96.45% | 96.73% | 96.99% |
@@ -138,79 +138,77 @@ proportional hazards assumption works pretty well, but isn’t perfect.
 
 # Cost effectiveness
 
-[Hard drive prices](prices.csv) are the median of current US listings,
-gathered on 2026-12-15: every new-condition eBay Buy It Now listing for
-each part number (cheapest 10, excluding lots, recertified units, and
-scam-cheap outliers), plus listings from Amazon, Newegg, and drive
-resellers found by Claude Opus 5.5 web-search agents. Each price is the
-median of the new listings; where no new listing exists, it is the
-median of used or refurbished ones, and the condition column says so.
-Every listing behind each median is in
-[price_listings.csv](price_listings.csv). I use the price data to
-calculate the cost to store 1TB of data for 5 years for each drive,
-limited to drives with \>70% expected 5 year survival, as I want to buy
-drives that are unlikely to fail on me. Note that these prices could be
-wrong, some medians rest on one or two listings, and only one drive may
-be available at the given price.
+[Hard drive prices](prices.csv) come from US listings that were live at
+the listed price on 2026-12-15: new-condition eBay Buy It Now listings
+located in the US (cheapest 10 per part number, excluding lots,
+recertified units, and scam-cheap outliers), plus drive-reseller pages
+that Claude Opus 5.5 web-search agents opened. Each price is the median
+listing among the new ones (the cheaper of the two middle listings when
+the count is even), and the model name links to that listing. Where no
+new listing exists, the median comes from used or refurbished ones, and
+the condition column says so. Every listing is in
+[price_listings.csv](price_listings.csv); its condition column notes
+special-order and low-stock listings. I use the price data to calculate
+the cost to store 1TB of data for 5 years for each drive, limited to
+drives with \>70% expected 5 year survival, as I want to buy drives that
+are unlikely to fail on me. Note that listings sell out and prices
+change, and some prices rest on one or two listings.
 
 | model | price | condition | capacity_tb | surv_5yr_lower | cost_per_tb | cost_per_tb_5yr |
 |:---|---:|:---|:---|---:|---:|---:|
-| [toshiba md04aba400v](https://www.ebay.com/sch/i.html?_nkw=md04aba400v&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 45.0 | used/refurb | 04 | 92.3 | 11.2 | 12.2 |
-| [wdc huh721212aln604](https://www.ebay.com/sch/i.html?_nkw=huh721212aln604&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 347.4 | new | 12 | 89.6 | 28.9 | 32.3 |
-| [wdc wuh721816ale6l0](https://www.ebay.com/sch/i.html?_nkw=wuh721816ale6l0&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 520.0 | new | 16 | 92.7 | 32.5 | 35.1 |
-| [st14000nm001g](https://www.ebay.com/sch/i.html?_nkw=st14000nm001g&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 464.0 | new | 14 | 93.2 | 33.1 | 35.6 |
-| [wdc hms5c4040ale640](https://www.ebay.com/sch/i.html?_nkw=hms5c4040ale640&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 148.5 | new | 04 | 97.5 | 37.1 | 38.1 |
-| [wdc hds724040ale640](https://www.ebay.com/sch/i.html?_nkw=hds724040ale640&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 124.0 | new | 04 | 79.5 | 31.0 | 39.0 |
-| [wdc wd30efrx](https://www.ebay.com/sch/i.html?_nkw=wd30efrx&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 86.4 | new | 03 | 73.6 | 28.8 | 39.2 |
-| [st14000nm000j](https://www.ebay.com/sch/i.html?_nkw=st14000nm000j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 478.1 | new | 14 | 84.6 | 34.1 | 40.4 |
-| [st16000nm001g](https://www.ebay.com/sch/i.html?_nkw=st16000nm001g&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 631.2 | new | 16 | 96.4 | 39.5 | 40.9 |
-| [wdc wuh721414ale6l4](https://www.ebay.com/sch/i.html?_nkw=wuh721414ale6l4&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 565.0 | new | 14 | 97.1 | 40.4 | 41.6 |
-| [st12000nm001g](https://www.ebay.com/sch/i.html?_nkw=st12000nm001g&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 481.7 | new | 12 | 95.1 | 40.1 | 42.2 |
-| [st12000nm0007](https://www.ebay.com/sch/i.html?_nkw=st12000nm0007&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 444.6 | new | 12 | 87.2 | 37.1 | 42.5 |
-| [st12000nm000j](https://www.ebay.com/sch/i.html?_nkw=st12000nm000j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 470.2 | new | 12 | 91.3 | 39.2 | 42.9 |
-| [wdc huh721212ale600](https://www.ebay.com/sch/i.html?_nkw=huh721212ale600&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 502.2 | new | 12 | 96.9 | 41.9 | 43.2 |
-| [wdc wuh721816ale6l4](https://www.ebay.com/sch/i.html?_nkw=wuh721816ale6l4&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 670.5 | new | 16 | 96.4 | 41.9 | 43.5 |
-| [st12000nm0008](https://www.ebay.com/sch/i.html?_nkw=st12000nm0008&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 471.6 | new | 12 | 90.4 | 39.3 | 43.5 |
-| [toshiba mg08aca16te](https://www.ebay.com/sch/i.html?_nkw=mg08aca16te&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 690.7 | new | 16 | 93.4 | 43.2 | 46.2 |
-| [toshiba mg08aca16ta](https://www.ebay.com/sch/i.html?_nkw=mg08aca16ta&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 699.5 | new | 16 | 93.8 | 43.7 | 46.6 |
-| [st6000dx000](https://www.ebay.com/sch/i.html?_nkw=st6000dx000&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 270.0 | new | 06 | 95.6 | 45.0 | 47.1 |
-| [st4000dm000](https://www.ebay.com/sch/i.html?_nkw=st4000dm000&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 169.0 | new | 04 | 89.1 | 42.2 | 47.4 |
-| [st18000nm000j](https://www.ebay.com/sch/i.html?_nkw=st18000nm000j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 668.3 | new | 18 | 77.5 | 37.1 | 47.9 |
-| [toshiba mg11aca24te](https://www.ebay.com/sch/i.html?_nkw=mg11aca24te&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 1105.9 | new | 24 | 95.3 | 46.1 | 48.4 |
-| [toshiba mg08aca16tey](https://www.ebay.com/sch/i.html?_nkw=mg08aca16tey&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 686.6 | new | 16 | 88.0 | 42.9 | 48.8 |
-| [wdc wd60efrx](https://www.ebay.com/sch/i.html?_nkw=wd60efrx&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 228.1 | new | 06 | 77.6 | 38.0 | 49.0 |
-| [st16000nm002j](https://www.ebay.com/sch/i.html?_nkw=st16000nm002j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 740.2 | new | 16 | 94.0 | 46.3 | 49.2 |
-| [wdc hds722020ala330](https://www.ebay.com/sch/i.html?_nkw=hds722020ala330&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 92.5 | new | 02 | 90.5 | 46.3 | 51.1 |
-| [wdc wuh722626ale6l4](https://www.ebay.com/sch/i.html?_nkw=wuh722626ale6l4&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 1224.0 | new | 26 | 91.6 | 47.1 | 51.4 |
-| [wdc hds5c4040ale630](https://www.ebay.com/sch/i.html?_nkw=hds5c4040ale630&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 200.0 | used/refurb | 04 | 95.6 | 50.0 | 52.3 |
-| [toshiba mg10aca20te](https://www.ebay.com/sch/i.html?_nkw=mg10aca20te&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 986.0 | new | 20 | 94.2 | 49.3 | 52.3 |
-| [st8000dm002](https://www.ebay.com/sch/i.html?_nkw=st8000dm002&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 396.0 | new | 08 | 93.8 | 49.5 | 52.8 |
-| [st8000nm0055](https://www.ebay.com/sch/i.html?_nkw=st8000nm0055&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 389.0 | new | 08 | 91.9 | 48.6 | 52.9 |
-| [st16000nm000j](https://www.ebay.com/sch/i.html?_nkw=st16000nm000j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 632.5 | new | 16 | 74.5 | 39.5 | 53.1 |
-| [wdc huh728080ale600](https://www.ebay.com/sch/i.html?_nkw=huh728080ale600&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 399.0 | new | 08 | 93.4 | 49.9 | 53.4 |
-| [toshiba mg07aca14tey](https://www.ebay.com/sch/i.html?_nkw=mg07aca14tey&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 675.7 | new | 14 | 89.8 | 48.3 | 53.8 |
-| [st10000nm0086](https://www.ebay.com/sch/i.html?_nkw=st10000nm0086&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 485.9 | new | 10 | 86.3 | 48.6 | 56.3 |
-| [wdc hds723030ala640](https://www.ebay.com/sch/i.html?_nkw=hds723030ala640&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 150.0 | new | 03 | 88.7 | 50.0 | 56.4 |
-| [st8000nm000a](https://www.ebay.com/sch/i.html?_nkw=st8000nm000a&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 431.5 | new | 08 | 94.6 | 53.9 | 57.0 |
-| [wdc huh721212ale604](https://www.ebay.com/sch/i.html?_nkw=huh721212ale604&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 625.1 | new | 12 | 91.3 | 52.1 | 57.1 |
-| [st10000nm001g](https://www.ebay.com/sch/i.html?_nkw=st10000nm001g&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 421.7 | new | 10 | 73.3 | 42.2 | 57.6 |
-| [toshiba mg07aca14ta](https://www.ebay.com/sch/i.html?_nkw=mg07aca14ta&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 789.0 | new | 14 | 95.0 | 56.4 | 59.3 |
-| [toshiba mg09aca16te](https://www.ebay.com/sch/i.html?_nkw=mg09aca16te&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 786.5 | new | 16 | 82.0 | 49.2 | 60.0 |
-| [toshiba hdwf180](https://www.ebay.com/sch/i.html?_nkw=hdwf180&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 339.5 | new | 08 | 70.2 | 42.4 | 60.5 |
-| [wdc hds5c3030ala630](https://www.ebay.com/sch/i.html?_nkw=hds5c3030ala630&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 180.0 | new | 03 | 95.2 | 60.0 | 63.0 |
-| [wdc wuh722222ale6l4](https://www.ebay.com/sch/i.html?_nkw=wuh722222ale6l4&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 1372.0 | new | 22 | 96.4 | 62.4 | 64.7 |
-| [wdc wd40efrx](https://www.ebay.com/sch/i.html?_nkw=wd40efrx&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 207.2 | new | 04 | 77.5 | 51.8 | 66.8 |
-| [wdc hus726040ale610](https://www.ebay.com/sch/i.html?_nkw=hus726040ale610&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 229.0 | new | 04 | 80.5 | 57.2 | 71.1 |
-| [st24000nm002h](https://www.ebay.com/sch/i.html?_nkw=st24000nm002h&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 1350.0 | new | 24 | 78.4 | 56.2 | 71.8 |
-| [st14000nm0138](https://www.ebay.com/sch/i.html?_nkw=st14000nm0138&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 783.1 | new | 14 | 73.7 | 55.9 | 75.9 |
-| [st8000dm005](https://www.ebay.com/sch/i.html?_nkw=st8000dm005&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 561.0 | new | 08 | 82.9 | 70.1 | 84.5 |
-| [toshiba dt01aca300](https://www.ebay.com/sch/i.html?_nkw=dt01aca300&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 200.0 | new | 03 | 70.2 | 66.7 | 95.0 |
+| [wdc hms5c4040ble640](https://www.ebay.com/itm/376885516618) | 100.0 | used/refurb | 04 | 98.2 | 25.0 | 25.5 |
+| [toshiba mg07aca14ta](https://www.aztekcomputers.com/mg07aca14ta-14tb-3-5-sata-hard-drive-toshiba/p) | 367.6 | new | 14 | 95.0 | 26.3 | 27.6 |
+| [toshiba mg07aca14tey](https://www.newtownspares.com/mg07aca14tey/) | 395.0 | new | 14 | 89.8 | 28.2 | 31.4 |
+| [wdc huh721212aln604](https://www.spaceboundsolutions.com/Product/557729-HGST-Ultrastar-He12-HUH721212ALN604-12TB-35-SATA-7200rpm-Internal-Hard-Drive) | 345.8 | new | 12 | 89.6 | 28.8 | 32.1 |
+| [wdc hms5c4040ale640](https://www.newtownspares.com/hms5c4040ale640/) | 136.2 | new | 04 | 97.5 | 34.1 | 34.9 |
+| [wdc wuh721816ale6l0](https://www.newtownspares.com/wuh721816ale6l0/) | 520.0 | new | 16 | 92.7 | 32.5 | 35.1 |
+| [wdc wuh721414ale6l4](https://www.ebay.com/itm/407396678097) | 520.0 | new | 14 | 97.1 | 37.1 | 38.2 |
+| [toshiba mg08aca16te](https://www.ebay.com/itm/168834291366) | 599.0 | new | 16 | 93.4 | 37.4 | 40.1 |
+| [st14000nm001g](https://www.ebay.com/itm/389805532427) | 535.3 | new | 14 | 93.2 | 38.2 | 41.0 |
+| [toshiba mg08aca16tey](https://www.ebay.com/itm/168834291366) | 599.0 | new | 16 | 88.0 | 37.4 | 42.6 |
+| [wdc huh721212ale600](https://www.ebay.com/itm/168825082914) | 499.0 | new | 12 | 96.9 | 41.6 | 42.9 |
+| [st16000nm001g](https://www.ebay.com/itm/389805534091) | 691.1 | new | 16 | 96.4 | 43.2 | 44.8 |
+| [wdc hds722020ala330](https://www.ebay.com/itm/334948592536) | 83.2 | new | 02 | 90.5 | 41.6 | 45.9 |
+| [st4000dm000](https://www.ebay.com/itm/188238056955) | 165.0 | new | 04 | 89.1 | 41.2 | 46.3 |
+| [st6000dx000](https://harddiskdirect.com/st6000dx000-seagate-desktop-hard-drive.html) | 270.0 | new | 06 | 95.6 | 45.0 | 47.1 |
+| [st12000nm0008](https://www.ebay.com/itm/168737413761) | 517.5 | new | 12 | 90.4 | 43.1 | 47.7 |
+| [st16000nm002j](https://www.boosthardware.com/part/st16000nm002j) | 724.0 | new | 16 | 94.0 | 45.2 | 48.1 |
+| [st14000nm000j](https://boosthardware.com/seagate/hard-drives/st14000nm000j-seagate-exos-14tb-enterprise-sata-6gbs-lff-7200rpm-512e-hdd) | 584.0 | new | 14 | 84.6 | 41.7 | 49.3 |
+| [toshiba mg10aca20te](https://www.newtownspares.com/mg10aca20te/) | 986.0 | new | 20 | 94.2 | 49.3 | 52.3 |
+| [st8000dm002](https://boosthardware.com/seagate/hard-drives/st8000dm002-seagate-barracuda-8tb-sata-6gbs-lff-7200rpm-512e-hdd) | 394.0 | new | 08 | 93.8 | 49.2 | 52.5 |
+| [st12000nm001g](https://www.newtownspares.com/st12000nm001g/) | 599.8 | new | 12 | 95.1 | 50.0 | 52.6 |
+| [st8000nm0055](https://www.ebay.com/itm/257822289641) | 390.0 | new | 08 | 91.9 | 48.7 | 53.1 |
+| [toshiba mg08aca16ta](https://www.disctech.com/Toshiba-MG08-Series-MG08ACA16TA-16TB-4Kn-SATA-Hard-Drive) | 799.0 | new | 16 | 93.8 | 49.9 | 53.2 |
+| [wdc wuh721816ale6l4](https://www.disctech.com/Western-Digital-UltraStar-DC-HC550-WUH721816ALE6L4-0F38462-16TB-3.5-7.2K-RPM-512e-SATA-6Gb-s-HDD) | 849.0 | new | 16 | 96.4 | 53.1 | 55.0 |
+| [toshiba mg11aca24te](https://www.disctech.com/Toshiba-MG11ACA24TE-24TB-3.5-LFF-6Gbps-7.2K-RPM-512e-MG11-Series-SATA-Hard-Drive) | 1279.0 | new | 24 | 95.3 | 53.3 | 55.9 |
+| [wdc hds723030ala640](https://www.ebay.com/itm/277644825181) | 150.0 | new | 03 | 88.7 | 50.0 | 56.4 |
+| [st12000nm0007](https://www.ebay.com/itm/318787173338) | 595.0 | new | 12 | 87.2 | 49.6 | 56.9 |
+| [st18000nm000j](https://www.ebay.com/itm/387400740183) | 799.0 | new | 18 | 77.5 | 44.4 | 57.3 |
+| [st12000nm000j](https://www.ebay.com/itm/800877619637) | 640.0 | new | 12 | 91.3 | 53.3 | 58.4 |
+| [toshiba mg09aca16te](https://www.ebay.com/itm/920070638331) | 774.0 | new | 16 | 82.0 | 48.4 | 59.0 |
+| [st16000nm000j](https://www.ebay.com/itm/389805533983) | 706.5 | new | 16 | 74.5 | 44.2 | 59.3 |
+| [st10000nm0086](https://www.ebay.com/itm/257760860717) | 525.0 | new | 10 | 86.3 | 52.5 | 60.8 |
+| [wdc wuh722626ale6l4](https://www.ebay.com/itm/236953384910) | 1459.0 | new | 26 | 91.6 | 56.1 | 61.2 |
+| [wdc hds5c3030ala630](https://www.ebay.com/itm/366869243142) | 180.0 | new | 03 | 95.2 | 60.0 | 63.0 |
+| [st8000nm000a](https://www.ebay.com/itm/960024306639) | 477.3 | new | 08 | 94.6 | 59.7 | 63.1 |
+| [wdc huh721212ale604](https://www.ebay.com/itm/397650470579) | 725.1 | new | 12 | 91.3 | 60.4 | 66.2 |
+| [st10000nm001g](https://www.ebay.com/itm/318502546856) | 486.3 | new | 10 | 73.3 | 48.6 | 66.4 |
+| [wdc huh728080ale600](https://www.disctech.com/Hitachi-Ultrastar-0F23267-HUH280ALE600-8TB-SATA-HDD) | 499.0 | new | 08 | 93.4 | 62.4 | 66.8 |
+| [wdc wuh722222ale6l4](https://www.ebay.com/itm/185665633715) | 1459.0 | new | 22 | 96.4 | 66.3 | 68.8 |
+| [st8000dm005](https://boosthardware.com/seagate/hard-drives/st8000dm005-seagate-barracuda-8tb-sata-6gbs-lff-7200rpm-512e-hdd) | 474.0 | new | 08 | 82.9 | 59.2 | 71.4 |
+| [st24000nm002h](https://www.ebay.com/itm/357983054293) | 1395.0 | new | 24 | 78.4 | 58.1 | 74.2 |
+| [wdc wd40efrx](https://harddiskdirect.com/wd40efrx-124234.html) | 230.0 | used/refurb | 04 | 77.5 | 57.5 | 74.2 |
+| [toshiba hdwf180](https://www.disctech.com/Toshiba-X300-HDWF180XZSTA-8TB-SATA-Hard-Drive) | 499.0 | new | 08 | 70.2 | 62.4 | 88.9 |
+| [wdc hus726040ale610](https://www.boosthardware.com/part/hus726040ale610) | 304.0 | new | 04 | 80.5 | 76.0 | 94.4 |
+| [toshiba dt01aca300](https://www.ebay.com/itm/820325605032) | 200.0 | new | 03 | 70.2 | 66.7 | 95.0 |
+| [wdc wd60efrx](https://www.ebay.com/itm/801041654045) | 492.6 | new | 06 | 77.6 | 82.1 | 105.8 |
+| [wdc wd30efrx](https://www.disctech.com/Western-Digital-WD30EFRX-3000GB-SATA-Hard-Drive) | 289.0 | new | 03 | 73.6 | 96.3 | 130.9 |
 
 According to this analysis, the most cost effective new drive is the
-[wdc
-huh721212aln604](https://www.ebay.com/sch/i.html?_nkw=huh721212aln604&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500),
-which costs \$347.38 and has a 5 year survival rate of 89.6%. This drive
-costs \$32.29 to store 1 TB for 5 years (this price includes the
+[toshiba
+mg07aca14ta](https://www.aztekcomputers.com/mg07aca14ta-14tb-3-5-sata-hard-drive-toshiba/p),
+which costs \$367.58 and has a 5 year survival rate of 95.0%. This drive
+costs \$27.63 to store 1 TB for 5 years (this price includes the
 probability of failure).
 
 Again, the price data is probably incorrect, but its still an
@@ -223,6 +221,7 @@ than 2TB:
 
 | model | capacity_tb | N | drive_days | failures | years_97pct | surv_5yr_lo | surv_5yr | surv_5yr_hi |
 |:---|:---|---:|---:|---:|:---|:---|:---|:---|
+| wdc hms5c4040ble640 | 04 | 16348 | 41817671 | 455 | 7.0 | 98.19% | 98.35% | 98.49% |
 | wdc hms5c4040ale640 | 04 | 8716 | 18335148 | 254 | 5.6 | 97.48% | 97.77% | 98.03% |
 | wdc wuh721414ale6l4 | 14 | 8871 | 17929867 | 271 | 5.1 | 97.12% | 97.44% | 97.72% |
 | wdc huh721212ale600 | 12 | 2697 | 6624805 | 111 | 4.9 | 96.90% | 97.42% | 97.85% |

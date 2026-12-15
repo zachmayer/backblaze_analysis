@@ -141,21 +141,16 @@ print(out)
 Note that the curves all have the same shape, but each model has a different slope. Compare this plot to the Kaplan-Meier plot above: The proportional hazards assumption works pretty well, but isn't perfect.
 
 # Cost effectiveness
-[Hard drive prices](prices.csv) are the median of current US listings, gathered on 2026-12-15: every new-condition eBay Buy It Now listing for each part number (cheapest 10, excluding lots, recertified units, and scam-cheap outliers), plus listings from Amazon, Newegg, and drive resellers found by Claude Opus 5.5 web-search agents. Each price is the median of the new listings; where no new listing exists, it is the median of used or refurbished ones, and the condition column says so. Every listing behind each median is in [price_listings.csv](price_listings.csv). I use the price data to calculate the cost to store 1TB of data for 5 years for each drive, limited to drives with >70% expected 5 year survival, as I want to buy drives that are unlikely to fail on me. Note that these prices could be wrong, some medians rest on one or two listings, and only one drive may be available at the given price.
+[Hard drive prices](prices.csv) come from US listings that were live at the listed price on 2026-12-15: new-condition eBay Buy It Now listings located in the US (cheapest 10 per part number, excluding lots, recertified units, and scam-cheap outliers), plus drive-reseller pages that Claude Opus 5.5 web-search agents opened. Each price is the median listing among the new ones (the cheaper of the two middle listings when the count is even), and the model name links to that listing. Where no new listing exists, the median comes from used or refurbished ones, and the condition column says so. Every listing is in [price_listings.csv](price_listings.csv); its condition column notes special-order and low-stock listings. I use the price data to calculate the cost to store 1TB of data for 5 years for each drive, limited to drives with >70% expected 5 year survival, as I want to buy drives that are unlikely to fail on me. Note that listings sell out and prices change, and some prices rest on one or two listings.
 
 ```{r prices, echo=FALSE}
-ebay_url <- function(model){
-  part_number <- sub(".* ", "", model)
-  sprintf("[%s](https://www.ebay.com/sch/i.html?_nkw=%s&LH_BIN=1&_sop=15&LH_ItemCondition=1000|1500)", model, part_number)
-}
-
 prices <- data.table::fread('prices.csv')
 prices <- data.table::merge.data.table(prices, dat, by='model', all.x=T)
 prices <- prices[surv_5yr_lower > 0.70,]
 prices[,cost_per_tb := price / as.numeric(capacity_tb)]
 prices[,cost_per_tb_5yr := cost_per_tb / surv_5yr_lower]
 prices <- prices[order(cost_per_tb_5yr),]
-prices <- prices[,list(model = ebay_url(model), price, condition, capacity_tb, surv_5yr_lower=surv_5yr_lower*100, cost_per_tb, cost_per_tb_5yr)]
+prices <- prices[,list(model = sprintf("[%s](%s)", model, url), price, condition, capacity_tb, surv_5yr_lower=surv_5yr_lower*100, cost_per_tb, cost_per_tb_5yr)]
 best_model <- prices[condition == "new",][1,]
 knitr::kable(prices, digits=1)
 ```

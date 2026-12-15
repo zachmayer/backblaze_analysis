@@ -1,89 +1,81 @@
-model,price,condition
-samsung ssd 860 pro 2tb,658.76,new
-samsung ssd 870 evo 2tb,399.25,new
-seagate barracuda ssd za2000cm10002,468.07,new
-st10000nm001g,421.68,new
-st10000nm0086,485.89,new
-st12000nm0007,444.6,new
-st12000nm0008,471.59,new
-st12000nm000j,470.19,new
-st12000nm001g,481.67,new
-st12000nm002h,499,new
-st12000nm003g,474,new
-st12000nm0117,256.07,new
-st14000nm000j,478.06,new
-st14000nm0018,517.38,new
-st14000nm001g,463.99,new
-st14000nm0138,783.11,new
-st16000nm000g,600,used/refurb
-st16000nm000j,632.45,new
-st16000nm001g,631.2,new
-st16000nm002h,644.48,new
-st16000nm002j,740.16,new
-st16000nm005g,719.94,new
-st18000nm000j,668.28,new
-st2000dl001,214,new
-st2000dl003,120,new
-st2000dm001,114,new
-st2000vn000,194.17,new
-st24000nm002h,1350,new
-st3000dm001,109.36,new
-st32000542as,154.06,new
-st33000651as,176.55,new
-st4000dm000,169,new
-st4000dm001,339.28,new
-st4000dm004,154.49,new
-st4000dm005,285.99,new
-st4000dx000,189,new
-st4000dx002,200.92,new
-st6000dm001,379.24,new
-st6000dm004,321.16,new
-st6000dx000,270,new
-st8000dm002,395.95,new
-st8000dm004,249.99,new
-st8000dm005,560.96,new
-st8000nm000a,431.5,new
-st8000nm0055,389.02,new
-toshiba dt01aca300,200,new
-toshiba hdwe160,152.49,used/refurb
-toshiba hdwf180,339.48,new
-toshiba md04aba400v,45,used/refurb
-toshiba md04aba500v,346.5,new
-toshiba mg07aca14ta,789,new
-toshiba mg07aca14tey,675.74,new
-toshiba mg08aca16ta,699.5,new
-toshiba mg08aca16te,690.69,new
-toshiba mg08aca16tey,686.63,new
-toshiba mg09aca16te,786.5,new
-toshiba mg10aca20te,986,new
-toshiba mg11aca16te,865,new
-toshiba mg11aca24te,1105.9,new
-wdc hds5c3030ala630,179.99,new
-wdc hds5c3030ble630,299.99,new
-wdc hds5c4040ale630,199.99,used/refurb
-wdc hds722020ala330,92.53,new
-wdc hds723020bla642,180,new
-wdc hds723030ala640,150,new
-wdc hds723030ble640,90,new
-wdc hds724040ale640,124,new
-wdc hms5c4040ale640,148.5,new
-wdc huh721010ale600,484.45,new
-wdc huh721212ale600,502.25,new
-wdc huh721212ale604,625.06,new
-wdc huh721212aln604,347.38,new
-wdc huh728080ale600,399,new
-wdc huh728080ale604,432.22,new
-wdc hus726040ale610,229,new
-wdc hus728t8tale6l4,484.44,new
-wdc wd20efrx,87.58,new
-wdc wd30efrx,86.45,new
-wdc wd30ezrs,39.99,used/refurb
-wdc wd30ezrx,165,new
-wdc wd40efrx,207.24,new
-wdc wd60efrx,228.12,new
-wdc wuh721414ale6l4,565,new
-wdc wuh721816ale6l0,520,new
-wdc wuh721816ale6l4,670.5,new
-wdc wuh722016cle6l4,812,new
-wdc wuh722222ale6l4,1372,new
-wdc wuh722626ale6l4,1224,new
+model,price,condition,url
+samsung ssd 860 pro 2tb,689.99,new,https://www.ebay.com/itm/156641901250
+samsung ssd 870 evo 2tb,399,new,https://www.ebay.com/itm/820471758768
+seagate barracuda ssd za2000cm10002,336.19,new,https://www.partschase.com/seagate-barracuda-za2000cm10002-2-tb-solid-state-drive-sata-sata-600-2
+st10000nm001g,486.31,new,https://www.ebay.com/itm/318502546856
+st10000nm0086,524.95,new,https://www.ebay.com/itm/257760860717
+st12000nm0007,595,new,https://www.ebay.com/itm/318787173338
+st12000nm0008,517.52,new,https://www.ebay.com/itm/168737413761
+st12000nm000j,639.99,new,https://www.ebay.com/itm/800877619637
+st12000nm001g,599.81,new,https://www.newtownspares.com/st12000nm001g/
+st12000nm002h,499,new,https://www.ebay.com/itm/168884743292
+st12000nm003g,474,new,https://boosthardware.com/part/st12000nm003g
+st14000nm000j,584,new,https://boosthardware.com/seagate/hard-drives/st14000nm000j-seagate-exos-14tb-enterprise-sata-6gbs-lff-7200rpm-512e-hdd
+st14000nm0018,536.21,new,https://www.ebay.com/itm/158359907175
+st14000nm001g,535.32,new,https://www.ebay.com/itm/389805532427
+st16000nm000g,663.74,used/refurb,https://www.compudevices.com/st16000nm000g-seagate-exos-x16-16tb-7200rpm-sata-6gbps-256mb-buffer-512e-4kn-enterprise-3-5-inch-hard-drive
+st16000nm000j,706.52,new,https://www.ebay.com/itm/389805533983
+st16000nm001g,691.13,new,https://www.ebay.com/itm/389805534091
+st16000nm002h,664.99,new,https://www.ebay.com/itm/236990964733
+st16000nm002j,724,new,https://www.boosthardware.com/part/st16000nm002j
+st16000nm005g,799,new,https://www.disctech.com/Dell-39XRY-Seagate-Exos-X16-ST16000NM005G-16TB-6Gbps-7.2K-512e-Enterprise-SATA-HDD
+st18000nm000j,799,new,https://www.ebay.com/itm/387400740183
+st2000dl001,219,new,https://www.disctech.com/Seagate-Barracuda-LP-2000GB-SATA-Hard-Drive-ST2000DL001
+st2000dl003,110,new,https://www.ebay.com/itm/188590890329
+st2000dm001,109,new,https://www.ebay.com/itm/168762171624
+st2000vn000,119,used/refurb,https://boosthardware.com/part/st2000vn000
+st24000nm002h,1395,new,https://www.ebay.com/itm/357983054293
+st3000dm001,110.73,new,https://www.ebay.com/itm/188778109073
+st32000542as,209,new,https://boosthardware.com/part/st32000542as
+st33000651as,154,new,https://boosthardware.com/seagate/hard-drives/st33000651as-seagate-barracuda-3tb-sata-6gbs-lff-7200rpm-hdd
+st4000dm000,165,new,https://www.ebay.com/itm/188238056955
+st4000dm001,466.24,new,https://www.newtownspares.com/st4000dm001/
+st4000dm004,163.49,new,https://www.ebay.com/itm/292141988332
+st4000dm005,137.99,new,https://www.ebay.com/itm/128247874550
+st4000dx000,189,new,https://www.ebay.com/itm/389059520796
+st4000dx002,184.07,new,https://www.serverblink.com/st4000dx002-seagate-desktop-sshd-4tb-sata-6gb-s-5900rpm-128mb-cache-8gb-mlc-ssd-3-5-inch-internal-hybrid-hard-drive/
+st6000dm001,378.19,new,https://www.ebay.com/itm/336805203781
+st6000dm004,729.95,used/refurb,https://www.hardwarejet.com/seagate-st6000dm004.html
+st6000dx000,270,new,https://harddiskdirect.com/st6000dx000-seagate-desktop-hard-drive.html
+st8000dm002,394,new,https://boosthardware.com/seagate/hard-drives/st8000dm002-seagate-barracuda-8tb-sata-6gbs-lff-7200rpm-512e-hdd
+st8000dm004,249.99,new,https://www.ebay.com/itm/236247057957
+st8000dm005,474,new,https://boosthardware.com/seagate/hard-drives/st8000dm005-seagate-barracuda-8tb-sata-6gbs-lff-7200rpm-512e-hdd
+st8000nm000a,477.26,new,https://www.ebay.com/itm/960024306639
+st8000nm0055,389.95,new,https://www.ebay.com/itm/257822289641
+toshiba dt01aca300,200,new,https://www.ebay.com/itm/820325605032
+toshiba hdwf180,499,new,https://www.disctech.com/Toshiba-X300-HDWF180XZSTA-8TB-SATA-Hard-Drive
+toshiba md04aba500v,344,new,https://boosthardware.com/toshiba/hard-drives/md04aba500v-toshiba-5tb-surveillance-optimized-sata-6gbs-lff-5400rpm-512e-hdd
+toshiba mg07aca14ta,367.58,new,https://www.aztekcomputers.com/mg07aca14ta-14tb-3-5-sata-hard-drive-toshiba/p
+toshiba mg07aca14tey,395,new,https://www.newtownspares.com/mg07aca14tey/
+toshiba mg08aca16ta,799,new,https://www.disctech.com/Toshiba-MG08-Series-MG08ACA16TA-16TB-4Kn-SATA-Hard-Drive
+toshiba mg08aca16te,599,new,https://www.ebay.com/itm/168834291366
+toshiba mg08aca16tey,599,new,https://www.ebay.com/itm/168834291366
+toshiba mg09aca16te,774,new,https://www.ebay.com/itm/920070638331
+toshiba mg10aca20te,986,new,https://www.newtownspares.com/mg10aca20te/
+toshiba mg11aca16te,799,new,https://www.disctech.com/Toshiba-MG11ACA16TE-16TB-SATA-7.2K-6Gbps-3.5-Hard-Drive-NAS-Compatible
+toshiba mg11aca24te,1279,new,https://www.disctech.com/Toshiba-MG11ACA24TE-24TB-3.5-LFF-6Gbps-7.2K-RPM-512e-MG11-Series-SATA-Hard-Drive
+wdc hds5c3030ala630,179.99,new,https://www.ebay.com/itm/366869243142
+wdc hds722020ala330,83.19,new,https://www.ebay.com/itm/334948592536
+wdc hds723020bla642,180,new,https://www.ebay.com/itm/198502149389
+wdc hds723030ala640,150,new,https://www.ebay.com/itm/277644825181
+wdc hds723030ble640,90,new,https://www.serverblink.com/hds723030ble640-hitachi-3tb-7200rpm-sata-6gb-s-64mb-cache-3-5-inch-hard-drive/
+wdc hms5c4040ale640,136.21,new,https://www.newtownspares.com/hms5c4040ale640/
+wdc hms5c4040ble640,100,used/refurb,https://www.ebay.com/itm/376885516618
+wdc huh721212ale600,499,new,https://www.ebay.com/itm/168825082914
+wdc huh721212ale604,725.12,new,https://www.ebay.com/itm/397650470579
+wdc huh721212aln604,345.76,new,https://www.spaceboundsolutions.com/Product/557729-HGST-Ultrastar-He12-HUH721212ALN604-12TB-35-SATA-7200rpm-Internal-Hard-Drive
+wdc huh728080ale600,499,new,https://www.disctech.com/Hitachi-Ultrastar-0F23267-HUH280ALE600-8TB-SATA-HDD
+wdc huh728080ale604,494.99,new,https://www.ebay.com/itm/327405470541
+wdc hus726040ale610,304,new,https://www.boosthardware.com/part/hus726040ale610
+wdc hus728t8tale6l4,445.83,new,https://www.ebay.com/itm/307325685351
+wdc wd20efrx,93.16,new,https://www.ebay.com/itm/168696894445
+wdc wd30efrx,289,new,https://www.disctech.com/Western-Digital-WD30EFRX-3000GB-SATA-Hard-Drive
+wdc wd30ezrx,160,new,https://www.ebay.com/itm/820325533260
+wdc wd40efrx,230,used/refurb,https://harddiskdirect.com/wd40efrx-124234.html
+wdc wd60efrx,492.63,new,https://www.ebay.com/itm/801041654045
+wdc wuh721414ale6l4,520,new,https://www.ebay.com/itm/407396678097
+wdc wuh721816ale6l0,520,new,https://www.newtownspares.com/wuh721816ale6l0/
+wdc wuh721816ale6l4,849,new,https://www.disctech.com/Western-Digital-UltraStar-DC-HC550-WUH721816ALE6L4-0F38462-16TB-3.5-7.2K-RPM-512e-SATA-6Gb-s-HDD
+wdc wuh722016cle6l4,779,new,https://www.disctech.com/Western-Digital-UltraStar-DC-HC555-WUH722016CLE6L4-0B48722-16TB-3.5-7.2K-RPM-512e-SATA-6Gb-s-HDD
+wdc wuh722222ale6l4,1459,new,https://www.ebay.com/itm/185665633715
+wdc wuh722626ale6l4,1459,new,https://www.ebay.com/itm/236953384910
