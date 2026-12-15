@@ -71,17 +71,17 @@ I’m only showing the single best model in this size range).
 
 Data details:
 
-- **model** is the drive model.\
-- **capacity_tb** is the size of the drive.\
-- **N** is the number of unique drives in the analysis.\
+- **model** is the drive model.
+- **capacity_tb** is the size of the drive.
+- **N** is the number of unique drives in the analysis.
 - **drive_days** is the total number of days that we’ve observed for
-  drives of this model in the sample.\
-- **failures** is the number of failures observed so far.\
+  drives of this model in the sample.
+- **failures** is the number of failures observed so far.
 - **years_97pct** Is the 97th percentile survival time for the drives.
-  97% of the drives will last at least this long.\
+  97% of the drives will last at least this long.
 - **surv_5yr_lo** is the lower bound of the 95% confidence interval of
-  the 5-year survival rate.\
-- **surv_5yr** is the 5-year survival rate.\
+  the 5-year survival rate.
+- **surv_5yr** is the 5-year survival rate.
 - **surv_5yr_hi** is the upper bound of the 95% confidence interval of
   the 5-year survival rate.
 
