@@ -36,7 +36,7 @@ clean_model_names <- function(x){
   x_unique <- sort(collapse::funique(x))
   x_map <- fastmatch::fmatch(x, x_unique)
 
-  # Remove control characters (C), combiners (M), punctuation (P), math (S) and whitespace (Z)
+  # Remove control characters (C), combiners (M), math (S) and whitespace (Z)
   x_unique <- stringi::stri_replace_all_regex(x_unique, '[[\\p{C}]|[\\p{M}]|[\\p{S}]|[\\p{Z}]]+', ' ')
   x_unique <- stringi::stri_trim_both(x_unique)
   x_unique <- stringi::stri_trans_tolower(x_unique)

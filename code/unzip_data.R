@@ -2,7 +2,7 @@
 # fread all csv files from a directory
 # select given columns from them
 # concatenate them together
-# then aggregate by date
+# then aggregate by drive
 
 # Parse command line arguments
 parser <- argparser::arg_parser("Unzip csv files and combine them")
