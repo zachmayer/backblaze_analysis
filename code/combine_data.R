@@ -4,20 +4,6 @@ parser <- argparser::add_argument(parser, "--verbose", help="Print extra output"
 args <- argparser::parse_args(parser)
 if (args$verbose) dput(args)
 
-# For debugging
-# args <- list(FALSE, help = FALSE, opts = NA, verbose=TRUE, input = c(
-#   "data/2013.csv", "data/2014.csv", "data/2015.csv",
-#   "data/Q1_2016.csv", "data/Q2_2016.csv", "data/Q3_2016.csv", "data/Q4_2016.csv",
-#   "data/Q1_2017.csv", "data/Q2_2017.csv", "data/Q3_2017.csv", "data/Q4_2017.csv",
-#   "data/Q1_2018.csv", "data/Q2_2018.csv", "data/Q3_2018.csv", "data/Q4_2018.csv",
-#   "data/Q1_2019.csv", "data/Q2_2019.csv", "data/Q3_2019.csv", "data/Q4_2019.csv",
-#   "data/Q1_2020.csv", "data/Q2_2020.csv", "data/Q3_2020.csv", "data/Q4_2020.csv",
-#   "data/Q1_2021.csv", "data/Q2_2021.csv", "data/Q3_2021.csv", "data/Q4_2021.csv",
-#   "data/Q1_2022.csv", "data/Q2_2022.csv", "data/Q3_2022.csv", "data/Q4_2022.csv",
-#   "data/Q1_2023.csv", "data/Q2_2023.csv", "data/Q3_2023.csv", "data/Q4_2023.csv",
-#   "data/Q1_2024.csv", "data/Q2_2024.csv"
-# ))
-
 # Load the data
 apply_fun = lapply
 if (args$verbose) apply_fun = pbapply::pblapply
@@ -39,13 +25,12 @@ data.table::setkeyv(dt, keys)
 
 # Cleanup drive capacities
 # NOTE: drive capacity will go down as drives fail
-dt[, capacity_tb := round(as.numeric(capacity_bytes) / 1e+12 / 0.1) * 0.1]  # To the nearest 0.5 TB
-dt[capacity_bytes <= "-1", capacity_tb := 0L]   # HDs can't have negative capacity.
+dt[, capacity_tb := round(as.numeric(capacity_bytes) / 1e+12 / 0.1) * 0.1]  # To the nearest 0.1 TB
 dt[capacity_tb < 0L, capacity_tb := 0L]   # HDs can't have negative capacity.
 dt[capacity_tb >= 1000L, capacity_tb := 0L]  # 1 PetaByte drives don't exist yet
 
 # Clean drive models
-clean_model_names <- compiler::cmpfun(function(x){
+clean_model_names <- function(x){
 
   # Only process unique strings
   x_unique <- sort(collapse::funique(x))
@@ -53,13 +38,12 @@ clean_model_names <- compiler::cmpfun(function(x){
 
   # Remove control characters (C), combiners (M), punctuation (P), math (S) and whitespace (Z)
   x_unique <- stringi::stri_replace_all_regex(x_unique, '[[\\p{C}]|[\\p{M}]|[\\p{S}]|[\\p{Z}]]+', ' ')
-  x <- stringi::stri_replace_all_regex(x, ' +', ' ')
   x_unique <- stringi::stri_trim_both(x_unique)
   x_unique <- stringi::stri_trans_tolower(x_unique)
 
   # Remap and return
   return(x_unique[x_map])
-})
+}
 dt[,model := clean_model_names(model)]
 
 # Check model names
@@ -69,10 +53,10 @@ if(nrow(ambiguous_model_data) > 0) {
   cat("...Drives serials with ambiguous model data. Using model from the latest date for:", ambiguous_model_data[["serial_number"]], "\n")
 }
 if(nrow(ambiguous_model_data) > 10L){
-  warning("10+ drives with ambiguous capacity data. Check the data and scripts.")
+  warning("10+ drives with ambiguous model data. Check the data and scripts.")
 }
 if(nrow(ambiguous_model_data) > 100L){
-  stop("100+ many drives with ambiguous capacity data. Check the data and scripts.")
+  stop("100+ drives with ambiguous model data. Check the data and scripts.")
 }
 
 # Aggregate

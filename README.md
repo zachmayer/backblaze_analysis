@@ -155,60 +155,60 @@ be available at the given price.
 
 | model | price | condition | capacity_tb | surv_5yr_lower | cost_per_tb | cost_per_tb_5yr |
 |:---|---:|:---|:---|---:|---:|---:|
-| [toshiba md04aba400v](https://www.ebay.com/sch/i.html?_from=R40&_nkw=md04aba400v&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 45.0 | used/refurb | 04 | 92.3 | 11.2 | 12.2 |
-| [wdc huh721212aln604](https://www.ebay.com/sch/i.html?_from=R40&_nkw=huh721212aln604&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 347.4 | new | 12 | 89.6 | 28.9 | 32.3 |
-| [wdc wuh721816ale6l0](https://www.ebay.com/sch/i.html?_from=R40&_nkw=wuh721816ale6l0&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 520.0 | new | 16 | 92.7 | 32.5 | 35.1 |
-| [st14000nm001g](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st14000nm001g&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 464.0 | new | 14 | 93.2 | 33.1 | 35.6 |
-| [wdc hms5c4040ale640](https://www.ebay.com/sch/i.html?_from=R40&_nkw=hms5c4040ale640&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 148.5 | new | 04 | 97.5 | 37.1 | 38.1 |
-| [wdc hds724040ale640](https://www.ebay.com/sch/i.html?_from=R40&_nkw=hds724040ale640&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 124.0 | new | 04 | 79.5 | 31.0 | 39.0 |
-| [wdc wd30efrx](https://www.ebay.com/sch/i.html?_from=R40&_nkw=wd30efrx&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 86.4 | new | 03 | 73.6 | 28.8 | 39.2 |
-| [st14000nm000j](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st14000nm000j&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 478.1 | new | 14 | 84.6 | 34.1 | 40.4 |
-| [st16000nm001g](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st16000nm001g&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 631.2 | new | 16 | 96.4 | 39.5 | 40.9 |
-| [wdc wuh721414ale6l4](https://www.ebay.com/sch/i.html?_from=R40&_nkw=wuh721414ale6l4&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 565.0 | new | 14 | 97.1 | 40.4 | 41.6 |
-| [st12000nm001g](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st12000nm001g&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 481.7 | new | 12 | 95.1 | 40.1 | 42.2 |
-| [st12000nm0007](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st12000nm0007&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 444.6 | new | 12 | 87.2 | 37.1 | 42.5 |
-| [st12000nm000j](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st12000nm000j&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 470.2 | new | 12 | 91.3 | 39.2 | 42.9 |
-| [wdc huh721212ale600](https://www.ebay.com/sch/i.html?_from=R40&_nkw=huh721212ale600&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 502.2 | new | 12 | 96.9 | 41.9 | 43.2 |
-| [wdc wuh721816ale6l4](https://www.ebay.com/sch/i.html?_from=R40&_nkw=wuh721816ale6l4&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 670.5 | new | 16 | 96.4 | 41.9 | 43.5 |
-| [st12000nm0008](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st12000nm0008&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 471.6 | new | 12 | 90.4 | 39.3 | 43.5 |
-| [toshiba mg08aca16te](https://www.ebay.com/sch/i.html?_from=R40&_nkw=mg08aca16te&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 690.7 | new | 16 | 93.4 | 43.2 | 46.2 |
-| [toshiba mg08aca16ta](https://www.ebay.com/sch/i.html?_from=R40&_nkw=mg08aca16ta&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 699.5 | new | 16 | 93.8 | 43.7 | 46.6 |
-| [st6000dx000](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st6000dx000&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 270.0 | new | 06 | 95.6 | 45.0 | 47.1 |
-| [st4000dm000](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st4000dm000&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 169.0 | new | 04 | 89.1 | 42.2 | 47.4 |
-| [st18000nm000j](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st18000nm000j&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 668.3 | new | 18 | 77.5 | 37.1 | 47.9 |
-| [toshiba mg11aca24te](https://www.ebay.com/sch/i.html?_from=R40&_nkw=mg11aca24te&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 1105.9 | new | 24 | 95.3 | 46.1 | 48.4 |
-| [toshiba mg08aca16tey](https://www.ebay.com/sch/i.html?_from=R40&_nkw=mg08aca16tey&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 686.6 | new | 16 | 88.0 | 42.9 | 48.8 |
-| [wdc wd60efrx](https://www.ebay.com/sch/i.html?_from=R40&_nkw=wd60efrx&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 228.1 | new | 06 | 77.6 | 38.0 | 49.0 |
-| [st16000nm002j](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st16000nm002j&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 740.2 | new | 16 | 94.0 | 46.3 | 49.2 |
-| [wdc hds722020ala330](https://www.ebay.com/sch/i.html?_from=R40&_nkw=hds722020ala330&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 92.5 | new | 02 | 90.5 | 46.3 | 51.1 |
-| [wdc wuh722626ale6l4](https://www.ebay.com/sch/i.html?_from=R40&_nkw=wuh722626ale6l4&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 1224.0 | new | 26 | 91.6 | 47.1 | 51.4 |
-| [wdc hds5c4040ale630](https://www.ebay.com/sch/i.html?_from=R40&_nkw=hds5c4040ale630&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 200.0 | used/refurb | 04 | 95.6 | 50.0 | 52.3 |
-| [toshiba mg10aca20te](https://www.ebay.com/sch/i.html?_from=R40&_nkw=mg10aca20te&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 986.0 | new | 20 | 94.2 | 49.3 | 52.3 |
-| [st8000dm002](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st8000dm002&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 396.0 | new | 08 | 93.8 | 49.5 | 52.8 |
-| [st8000nm0055](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st8000nm0055&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 389.0 | new | 08 | 91.9 | 48.6 | 52.9 |
-| [st16000nm000j](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st16000nm000j&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 632.5 | new | 16 | 74.5 | 39.5 | 53.1 |
-| [wdc huh728080ale600](https://www.ebay.com/sch/i.html?_from=R40&_nkw=huh728080ale600&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 399.0 | new | 08 | 93.4 | 49.9 | 53.4 |
-| [toshiba mg07aca14tey](https://www.ebay.com/sch/i.html?_from=R40&_nkw=mg07aca14tey&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 675.7 | new | 14 | 89.8 | 48.3 | 53.8 |
-| [st10000nm0086](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st10000nm0086&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 485.9 | new | 10 | 86.3 | 48.6 | 56.3 |
-| [wdc hds723030ala640](https://www.ebay.com/sch/i.html?_from=R40&_nkw=hds723030ala640&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 150.0 | new | 03 | 88.7 | 50.0 | 56.4 |
-| [st8000nm000a](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st8000nm000a&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 431.5 | new | 08 | 94.6 | 53.9 | 57.0 |
-| [wdc huh721212ale604](https://www.ebay.com/sch/i.html?_from=R40&_nkw=huh721212ale604&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 625.1 | new | 12 | 91.3 | 52.1 | 57.1 |
-| [st10000nm001g](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st10000nm001g&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 421.7 | new | 10 | 73.3 | 42.2 | 57.6 |
-| [toshiba mg07aca14ta](https://www.ebay.com/sch/i.html?_from=R40&_nkw=mg07aca14ta&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 789.0 | new | 14 | 95.0 | 56.4 | 59.3 |
-| [toshiba mg09aca16te](https://www.ebay.com/sch/i.html?_from=R40&_nkw=mg09aca16te&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 786.5 | new | 16 | 82.0 | 49.2 | 60.0 |
-| [toshiba hdwf180](https://www.ebay.com/sch/i.html?_from=R40&_nkw=hdwf180&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 339.5 | new | 08 | 70.2 | 42.4 | 60.5 |
-| [wdc hds5c3030ala630](https://www.ebay.com/sch/i.html?_from=R40&_nkw=hds5c3030ala630&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 180.0 | new | 03 | 95.2 | 60.0 | 63.0 |
-| [wdc wuh722222ale6l4](https://www.ebay.com/sch/i.html?_from=R40&_nkw=wuh722222ale6l4&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 1372.0 | new | 22 | 96.4 | 62.4 | 64.7 |
-| [wdc wd40efrx](https://www.ebay.com/sch/i.html?_from=R40&_nkw=wd40efrx&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 207.2 | new | 04 | 77.5 | 51.8 | 66.8 |
-| [wdc hus726040ale610](https://www.ebay.com/sch/i.html?_from=R40&_nkw=hus726040ale610&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 229.0 | new | 04 | 80.5 | 57.2 | 71.1 |
-| [st24000nm002h](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st24000nm002h&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 1350.0 | new | 24 | 78.4 | 56.2 | 71.8 |
-| [st14000nm0138](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st14000nm0138&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 783.1 | new | 14 | 73.7 | 55.9 | 75.9 |
-| [st8000dm005](https://www.ebay.com/sch/i.html?_from=R40&_nkw=st8000dm005&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 561.0 | new | 08 | 82.9 | 70.1 | 84.5 |
-| [toshiba dt01aca300](https://www.ebay.com/sch/i.html?_from=R40&_nkw=dt01aca300&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500) | 200.0 | new | 03 | 70.2 | 66.7 | 95.0 |
+| [toshiba md04aba400v](https://www.ebay.com/sch/i.html?_nkw=md04aba400v&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 45.0 | used/refurb | 04 | 92.3 | 11.2 | 12.2 |
+| [wdc huh721212aln604](https://www.ebay.com/sch/i.html?_nkw=huh721212aln604&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 347.4 | new | 12 | 89.6 | 28.9 | 32.3 |
+| [wdc wuh721816ale6l0](https://www.ebay.com/sch/i.html?_nkw=wuh721816ale6l0&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 520.0 | new | 16 | 92.7 | 32.5 | 35.1 |
+| [st14000nm001g](https://www.ebay.com/sch/i.html?_nkw=st14000nm001g&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 464.0 | new | 14 | 93.2 | 33.1 | 35.6 |
+| [wdc hms5c4040ale640](https://www.ebay.com/sch/i.html?_nkw=hms5c4040ale640&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 148.5 | new | 04 | 97.5 | 37.1 | 38.1 |
+| [wdc hds724040ale640](https://www.ebay.com/sch/i.html?_nkw=hds724040ale640&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 124.0 | new | 04 | 79.5 | 31.0 | 39.0 |
+| [wdc wd30efrx](https://www.ebay.com/sch/i.html?_nkw=wd30efrx&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 86.4 | new | 03 | 73.6 | 28.8 | 39.2 |
+| [st14000nm000j](https://www.ebay.com/sch/i.html?_nkw=st14000nm000j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 478.1 | new | 14 | 84.6 | 34.1 | 40.4 |
+| [st16000nm001g](https://www.ebay.com/sch/i.html?_nkw=st16000nm001g&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 631.2 | new | 16 | 96.4 | 39.5 | 40.9 |
+| [wdc wuh721414ale6l4](https://www.ebay.com/sch/i.html?_nkw=wuh721414ale6l4&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 565.0 | new | 14 | 97.1 | 40.4 | 41.6 |
+| [st12000nm001g](https://www.ebay.com/sch/i.html?_nkw=st12000nm001g&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 481.7 | new | 12 | 95.1 | 40.1 | 42.2 |
+| [st12000nm0007](https://www.ebay.com/sch/i.html?_nkw=st12000nm0007&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 444.6 | new | 12 | 87.2 | 37.1 | 42.5 |
+| [st12000nm000j](https://www.ebay.com/sch/i.html?_nkw=st12000nm000j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 470.2 | new | 12 | 91.3 | 39.2 | 42.9 |
+| [wdc huh721212ale600](https://www.ebay.com/sch/i.html?_nkw=huh721212ale600&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 502.2 | new | 12 | 96.9 | 41.9 | 43.2 |
+| [wdc wuh721816ale6l4](https://www.ebay.com/sch/i.html?_nkw=wuh721816ale6l4&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 670.5 | new | 16 | 96.4 | 41.9 | 43.5 |
+| [st12000nm0008](https://www.ebay.com/sch/i.html?_nkw=st12000nm0008&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 471.6 | new | 12 | 90.4 | 39.3 | 43.5 |
+| [toshiba mg08aca16te](https://www.ebay.com/sch/i.html?_nkw=mg08aca16te&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 690.7 | new | 16 | 93.4 | 43.2 | 46.2 |
+| [toshiba mg08aca16ta](https://www.ebay.com/sch/i.html?_nkw=mg08aca16ta&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 699.5 | new | 16 | 93.8 | 43.7 | 46.6 |
+| [st6000dx000](https://www.ebay.com/sch/i.html?_nkw=st6000dx000&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 270.0 | new | 06 | 95.6 | 45.0 | 47.1 |
+| [st4000dm000](https://www.ebay.com/sch/i.html?_nkw=st4000dm000&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 169.0 | new | 04 | 89.1 | 42.2 | 47.4 |
+| [st18000nm000j](https://www.ebay.com/sch/i.html?_nkw=st18000nm000j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 668.3 | new | 18 | 77.5 | 37.1 | 47.9 |
+| [toshiba mg11aca24te](https://www.ebay.com/sch/i.html?_nkw=mg11aca24te&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 1105.9 | new | 24 | 95.3 | 46.1 | 48.4 |
+| [toshiba mg08aca16tey](https://www.ebay.com/sch/i.html?_nkw=mg08aca16tey&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 686.6 | new | 16 | 88.0 | 42.9 | 48.8 |
+| [wdc wd60efrx](https://www.ebay.com/sch/i.html?_nkw=wd60efrx&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 228.1 | new | 06 | 77.6 | 38.0 | 49.0 |
+| [st16000nm002j](https://www.ebay.com/sch/i.html?_nkw=st16000nm002j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 740.2 | new | 16 | 94.0 | 46.3 | 49.2 |
+| [wdc hds722020ala330](https://www.ebay.com/sch/i.html?_nkw=hds722020ala330&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 92.5 | new | 02 | 90.5 | 46.3 | 51.1 |
+| [wdc wuh722626ale6l4](https://www.ebay.com/sch/i.html?_nkw=wuh722626ale6l4&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 1224.0 | new | 26 | 91.6 | 47.1 | 51.4 |
+| [wdc hds5c4040ale630](https://www.ebay.com/sch/i.html?_nkw=hds5c4040ale630&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 200.0 | used/refurb | 04 | 95.6 | 50.0 | 52.3 |
+| [toshiba mg10aca20te](https://www.ebay.com/sch/i.html?_nkw=mg10aca20te&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 986.0 | new | 20 | 94.2 | 49.3 | 52.3 |
+| [st8000dm002](https://www.ebay.com/sch/i.html?_nkw=st8000dm002&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 396.0 | new | 08 | 93.8 | 49.5 | 52.8 |
+| [st8000nm0055](https://www.ebay.com/sch/i.html?_nkw=st8000nm0055&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 389.0 | new | 08 | 91.9 | 48.6 | 52.9 |
+| [st16000nm000j](https://www.ebay.com/sch/i.html?_nkw=st16000nm000j&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 632.5 | new | 16 | 74.5 | 39.5 | 53.1 |
+| [wdc huh728080ale600](https://www.ebay.com/sch/i.html?_nkw=huh728080ale600&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 399.0 | new | 08 | 93.4 | 49.9 | 53.4 |
+| [toshiba mg07aca14tey](https://www.ebay.com/sch/i.html?_nkw=mg07aca14tey&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 675.7 | new | 14 | 89.8 | 48.3 | 53.8 |
+| [st10000nm0086](https://www.ebay.com/sch/i.html?_nkw=st10000nm0086&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 485.9 | new | 10 | 86.3 | 48.6 | 56.3 |
+| [wdc hds723030ala640](https://www.ebay.com/sch/i.html?_nkw=hds723030ala640&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 150.0 | new | 03 | 88.7 | 50.0 | 56.4 |
+| [st8000nm000a](https://www.ebay.com/sch/i.html?_nkw=st8000nm000a&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 431.5 | new | 08 | 94.6 | 53.9 | 57.0 |
+| [wdc huh721212ale604](https://www.ebay.com/sch/i.html?_nkw=huh721212ale604&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 625.1 | new | 12 | 91.3 | 52.1 | 57.1 |
+| [st10000nm001g](https://www.ebay.com/sch/i.html?_nkw=st10000nm001g&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 421.7 | new | 10 | 73.3 | 42.2 | 57.6 |
+| [toshiba mg07aca14ta](https://www.ebay.com/sch/i.html?_nkw=mg07aca14ta&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 789.0 | new | 14 | 95.0 | 56.4 | 59.3 |
+| [toshiba mg09aca16te](https://www.ebay.com/sch/i.html?_nkw=mg09aca16te&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 786.5 | new | 16 | 82.0 | 49.2 | 60.0 |
+| [toshiba hdwf180](https://www.ebay.com/sch/i.html?_nkw=hdwf180&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 339.5 | new | 08 | 70.2 | 42.4 | 60.5 |
+| [wdc hds5c3030ala630](https://www.ebay.com/sch/i.html?_nkw=hds5c3030ala630&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 180.0 | new | 03 | 95.2 | 60.0 | 63.0 |
+| [wdc wuh722222ale6l4](https://www.ebay.com/sch/i.html?_nkw=wuh722222ale6l4&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 1372.0 | new | 22 | 96.4 | 62.4 | 64.7 |
+| [wdc wd40efrx](https://www.ebay.com/sch/i.html?_nkw=wd40efrx&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 207.2 | new | 04 | 77.5 | 51.8 | 66.8 |
+| [wdc hus726040ale610](https://www.ebay.com/sch/i.html?_nkw=hus726040ale610&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 229.0 | new | 04 | 80.5 | 57.2 | 71.1 |
+| [st24000nm002h](https://www.ebay.com/sch/i.html?_nkw=st24000nm002h&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 1350.0 | new | 24 | 78.4 | 56.2 | 71.8 |
+| [st14000nm0138](https://www.ebay.com/sch/i.html?_nkw=st14000nm0138&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 783.1 | new | 14 | 73.7 | 55.9 | 75.9 |
+| [st8000dm005](https://www.ebay.com/sch/i.html?_nkw=st8000dm005&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 561.0 | new | 08 | 82.9 | 70.1 | 84.5 |
+| [toshiba dt01aca300](https://www.ebay.com/sch/i.html?_nkw=dt01aca300&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500) | 200.0 | new | 03 | 70.2 | 66.7 | 95.0 |
 
 According to this analysis, the most cost effective new drive is the
 [wdc
-huh721212aln604](https://www.ebay.com/sch/i.html?_from=R40&_nkw=huh721212aln604&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000%7C1500),
+huh721212aln604](https://www.ebay.com/sch/i.html?_nkw=huh721212aln604&LH_BIN=1&_sop=15&LH_ItemCondition=1000%7C1500),
 which costs \$347.38 and has a 5 year survival rate of 89.6%. This drive
 costs \$32.29 to store 1 TB for 5 years (this price includes the
 probability of failure).
