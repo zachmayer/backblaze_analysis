@@ -1,7 +1,7 @@
 name: ci
 
-# Two checks: the uv lockfile still installs and imports, and zizmor finds no
-# workflow security flaws. Dependabot's security bumps merge once they pass.
+# One check: zizmor finds no workflow security flaws. Dependabot's bumps merge
+# once it passes.
 on:
   push:
     branches: [main]
@@ -26,10 +26,6 @@ jobs:
           min-severity: medium
           advanced-security: false
           annotations: true
-      - uses: astral-sh/setup-uv@v10.4.2
-      # pyproject.toml caps Python at 3.12, the newest pandas 2.2.2 ships wheels for.
-      - run: uv sync --locked
-      - run: .venv/bin/python -c "import IPython, pandas, requests"
       # Dependabot's merge waits on this job, so on its PRs this job verifies the
       # lockfile too: the Verify lockfile workflow is not a required check. Only on
       # its PRs, so a bad release of the unpinned extension (that workflow says why)
