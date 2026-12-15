@@ -1,89 +1,89 @@
-model,price
-samsung ssd 860 pro 2tb,699.0
-samsung ssd 870 evo 2tb,499.99
-seagate barracuda ssd za2000cm10002,460.0
-st10000nm001g,599.65
-st10000nm0086,445.0
-st12000nm0007,595.0
-st12000nm0008,565.95
-st12000nm000j,647.97
-st12000nm001g,618.56
-st12000nm002h,619.95
-st12000nm003g,475.95
-st12000nm0117,515.21
-st14000nm000j,595.95
-st14000nm0018,644.45
-st14000nm001g,555.64
-st14000nm002j,550.0
-st16000nm000g,459.95
-st16000nm000j,653.67
-st16000nm001g,666.0
-st16000nm002h,892.0
-st16000nm002j,775.0
-st16000nm005g,805.5
-st18000nm000j,800.0
-st2000dl001,312.77
-st2000dl003,159.0
-st2000dm001,74.5
-st2000vn000,225.0
-st24000nm002h,1542.99
-st3000dm001,195.95
-st32000542as,205.03
-st33000651as,125.0
-st4000dm000,212.98
-st4000dm001,336.99
-st4000dm004,166.74
-st4000dm005,255.95
-st4000dx000,227.99
-st4000dx002,188.99
-st6000dm001,374.27
-st6000dm004,325.0
-st6000dx000,223.59
-st8000dm002,389.0
-st8000dm004,339.0
-st8000dm005,475.95
-st8000nm000a,588.47
-st8000nm0055,427.5
-toshiba dt01aca300,199.0
-toshiba hdwe160,333.33
-toshiba hdwf180,499.0
-toshiba md04aba400v,155.0
-toshiba md04aba500v,199.0
-toshiba mg07aca14ta,811.88
-toshiba mg07aca14tey,675.74
-toshiba mg08aca16ta,744.67
-toshiba mg08aca16te,899.0
-toshiba mg08aca16tey,784.0
-toshiba mg09aca16te,949.99
-toshiba mg10aca20te,849.5
-toshiba mg11aca16te,915.69
-toshiba mg11aca24te,1124.0
-wdc hds5c3030ala630,95.0
-wdc hds5c3030ble630,299.99
-wdc hds5c4040ale630,261.5
-wdc hds722020ala330,78.6
-wdc hds723020bla642,162.48
-wdc hds723030ala640,122.5
-wdc hds724040ale640,162.0
-wdc hms5c4040ale640,286.72
-wdc huh721010ale600,491.5
-wdc huh721212ale600,599.0
-wdc huh721212ale604,649.0
-wdc huh721212aln604,649.0
-wdc huh728080ale600,314.44
-wdc huh728080ale604,226.0
-wdc hus726040ale610,403.98
-wdc hus726040aln610,349.0
-wdc hus728t8tale6l4,696.47
-wdc wd20efrx,163.25
-wdc wd30efrx,267.18
-wdc wd30ezrs,342.0
-wdc wd30ezrx,253.0
-wdc wd40efrx,259.0
-wdc wd60efrx,347.48
-wdc wuh721414ale6l4,438.0
-wdc wuh721816ale6l0,643.5
-wdc wuh721816ale6l4,673.5
-wdc wuh722016cle6l4,869.5
-wdc wuh722222ale6l4,1459.0
-wdc wuh722626ale6l4,1435.5
+model,price,condition
+samsung ssd 860 pro 2tb,658.76,new
+samsung ssd 870 evo 2tb,399.25,new
+seagate barracuda ssd za2000cm10002,468.07,new
+st10000nm001g,421.68,new
+st10000nm0086,485.89,new
+st12000nm0007,444.6,new
+st12000nm0008,471.59,new
+st12000nm000j,470.19,new
+st12000nm001g,481.67,new
+st12000nm002h,499,new
+st12000nm003g,474,new
+st12000nm0117,256.07,new
+st14000nm000j,478.06,new
+st14000nm0018,517.38,new
+st14000nm001g,463.99,new
+st14000nm0138,783.11,new
+st16000nm000g,600,used/refurb
+st16000nm000j,632.45,new
+st16000nm001g,631.2,new
+st16000nm002h,644.48,new
+st16000nm002j,740.16,new
+st16000nm005g,719.94,new
+st18000nm000j,668.28,new
+st2000dl001,214,new
+st2000dl003,120,new
+st2000dm001,114,new
+st2000vn000,194.17,new
+st24000nm002h,1350,new
+st3000dm001,109.36,new
+st32000542as,154.06,new
+st33000651as,176.55,new
+st4000dm000,169,new
+st4000dm001,339.28,new
+st4000dm004,154.49,new
+st4000dm005,285.99,new
+st4000dx000,189,new
+st4000dx002,200.92,new
+st6000dm001,379.24,new
+st6000dm004,321.16,new
+st6000dx000,270,new
+st8000dm002,395.95,new
+st8000dm004,249.99,new
+st8000dm005,560.96,new
+st8000nm000a,431.5,new
+st8000nm0055,389.02,new
+toshiba dt01aca300,200,new
+toshiba hdwe160,152.49,used/refurb
+toshiba hdwf180,339.48,new
+toshiba md04aba400v,45,used/refurb
+toshiba md04aba500v,346.5,new
+toshiba mg07aca14ta,789,new
+toshiba mg07aca14tey,675.74,new
+toshiba mg08aca16ta,699.5,new
+toshiba mg08aca16te,690.69,new
+toshiba mg08aca16tey,686.63,new
+toshiba mg09aca16te,786.5,new
+toshiba mg10aca20te,986,new
+toshiba mg11aca16te,865,new
+toshiba mg11aca24te,1105.9,new
+wdc hds5c3030ala630,179.99,new
+wdc hds5c3030ble630,299.99,new
+wdc hds5c4040ale630,199.99,used/refurb
+wdc hds722020ala330,92.53,new
+wdc hds723020bla642,180,new
+wdc hds723030ala640,150,new
+wdc hds723030ble640,90,new
+wdc hds724040ale640,124,new
+wdc hms5c4040ale640,148.5,new
+wdc huh721010ale600,484.45,new
+wdc huh721212ale600,502.25,new
+wdc huh721212ale604,625.06,new
+wdc huh721212aln604,347.38,new
+wdc huh728080ale600,399,new
+wdc huh728080ale604,432.22,new
+wdc hus726040ale610,229,new
+wdc hus728t8tale6l4,484.44,new
+wdc wd20efrx,87.58,new
+wdc wd30efrx,86.45,new
+wdc wd30ezrs,39.99,used/refurb
+wdc wd30ezrx,165,new
+wdc wd40efrx,207.24,new
+wdc wd60efrx,228.12,new
+wdc wuh721414ale6l4,565,new
+wdc wuh721816ale6l0,520,new
+wdc wuh721816ale6l4,670.5,new
+wdc wuh722016cle6l4,812,new
+wdc wuh722222ale6l4,1372,new
+wdc wuh722626ale6l4,1224,new
