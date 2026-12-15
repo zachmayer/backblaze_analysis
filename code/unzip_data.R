@@ -2,9 +2,7 @@
 # fread all csv files from a directory
 # select given columns from them
 # concatenate them together
-# then aggregate by date
-
-#!/usr/bin/env Rscript
+# then aggregate by drive
 
 # Parse command line arguments
 parser <- argparser::arg_parser("Unzip csv files and combine them")
@@ -15,20 +13,13 @@ parser <- argparser::add_argument(parser, "--verbose", help="Print extra output"
 args <- argparser::parse_args(parser)
 if (args$verbose) dput(args)
 
-# Manually load args for testing
-# args <- list(
-#   input = "data/Q1_2018",
-#   output = "data/test.csv",
-#   verbose = TRUE
-# )
-
 # Validate required arguments
 if (is.na(args$input) || is.na(args$output)) {
   stop("Both input directory and output file must be specified.", call.=FALSE)
 }
 
 # Read the input files
-csv_files <- list.files(path = args$input, pattern = "*.csv", full.names = TRUE)
+csv_files <- list.files(path = args$input, pattern = "\\.csv$", full.names = TRUE)
 if (args$verbose) cat("...Found", length(csv_files), "csv files.\n")
 
 # Read CSV files to list
@@ -55,10 +46,9 @@ for (i in seq_along(dt_list)) {
 }
 
 # Drop bad files
-dt_list <- lapply(dt_list, function(x){
-  out <- if(nrow(x) == 0) NULL else x
-})
-bad_files <- csv_files[sapply(dt_list, is.null)]
+empty <- vapply(dt_list, nrow, integer(1)) == 0L
+bad_files <- csv_files[empty]
+dt_list <- dt_list[!empty]
 if(length(bad_files) > 0) cat("...Bad data files. Skipping:", bad_files, "\n")
 
 # Combine csv files

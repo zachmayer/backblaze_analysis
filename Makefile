@@ -6,8 +6,6 @@
 # combine together
 # consider as covariates
 
-# TODO: new make target to grab model prices on ebay to compute cost effectiveness of each drive
-
 # Default target
 .PHONY: help
 help:
@@ -61,7 +59,6 @@ $(ALL_FILES): $(DOWNLOAD_DIR)/%.zip:
 # Note that for the smart stats stats, different files have different columns
 # So if we want to process smart stats, we need much more complicated logic.
 # For this script we just want to analyze failure rates, so we drop the smart stats
-# Add trap 'rm -rf "$$TEMP_DIR"' EXIT; at the start to delete tempfiles
 # Takes about 4 minutes with 8 cores
 # ...Bad input files: data/Q1_2017/2017-01-30.csv — ???
 # ...Bad input files: data/2014/2014-11-02.csv — DST ends lol
@@ -85,10 +82,6 @@ results/survival.csv: results/drive_dates.csv code/survival.R
 README.md: README.Rmd results/survival.csv prices.csv
 	Rscript -e "rmarkdown::render('README.Rmd', 'github_document', clean=TRUE)"
 
-# Only need to do this once to get the models to price check
-prices.csv:
-	Rscript -e "data.table::fwrite(data.table::fread('results/survival.csv')[surv_5yr_lower > 0.70,][order(-surv_5yr_lower), list(model, price=NA)], 'prices.csv')"
-
 # Define make targets
 .PHONY: all
 all: download_data unzip_data combine_data analyze_data
@@ -100,7 +93,7 @@ clean:
 
 .PHONY: install_r
 install_r:
-	Rscript -e "install.packages(c('data.table', 'survival', 'survminer', 'collapse', 'stringi', 'argparser', 'pbapply', 'fastmatch', 'knitr'), repos='https://cran.rstudio.com/')"
+	Rscript -e "install.packages(c('data.table', 'survival', 'survminer', 'collapse', 'stringi', 'argparser', 'pbapply', 'fastmatch', 'knitr', 'rmarkdown'), repos='https://cran.rstudio.com/')"
 
 .PHONY: install_py
 install_py:

@@ -9,18 +9,9 @@ ref_level <- 'wdc hms5c4040ble640'  # Reliable 4TB drive with lots of drives and
 drive_dates[,model := factor(model)]
 drive_dates[,model := relevel(model, ref=ref_level)]
 
-# Kaplan-Meier survival curves
-km_model <- drive_dates[,survival::survfit(survival::Surv(time=days, failed) ~ 1 + model)]
-
 # Fit the cox model.  Takes about 2 mins
 cox_model <- drive_dates[,survival::coxph(survival::Surv(time=days, failed) ~ 1 + model, x=T)]
 
-
-# Fit an AFT model
-aft_model <- drive_dates[days>0, survival::survreg(survival::Surv(time=days, failed) ~ 1 + model, dist='exponential', x=T)]
-
-AIC(cox_model)
-AIC(aft_model)
 
 # Extract cox model coefficients
 # These coefficients are "hazard ratios".  Lower hazard is better
@@ -36,7 +27,7 @@ cf <- cf[order(`upper .95`, coef),]
 
 # Calculate median survival and 5 year survival per model
 CONF_LEVEL = .95
-newdata_all_models <- data.table::data.table(model = setdiff(cf[['model']], '(Intercept)'))
+newdata_all_models <- data.table::data.table(model = cf[['model']])
 cox_surv_curves <- survival::survfit(cox_model, conf.int = CONF_LEVEL, newdata = newdata_all_models, conf.type = "logit")
 quantiles_surv <- quantile(cox_surv_curves, .03)  # 3% survival quantile
 surv_5_year <- summary(cox_surv_curves, conf.int = CONF_LEVEL, times = 365.25 * 5)  # 5-year survival
@@ -50,8 +41,6 @@ dat <- drive_dates[,list(
   n_unique=length(collapse::funique(serial_number)),
   drive_days = sum(days),
   capacity_tb = max(capacity_tb),
-  naive_age_med = as.numeric(median(days)),
-  naive_age_mean = as.numeric(mean(days)),
   failed = sum(failed)
 ), by='model']
 dat[,model := as.character(model)]
