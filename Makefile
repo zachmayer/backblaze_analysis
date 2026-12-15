@@ -29,7 +29,7 @@ help:
 # Configuration
 BASE_URL := https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/
 END_YEAR := 2026
-END_QUARTER := Q2
+END_QUARTER := Q3
 
 # Directories
 DOWNLOAD_DIR := zip_data
