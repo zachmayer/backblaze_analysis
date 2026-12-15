@@ -144,11 +144,9 @@ Note that the curves all have the same shape, but each model has a different slo
 [Hard drive prices](prices.csv) are the median of current US listings, gathered on 2026-12-15: every new-condition eBay Buy It Now listing for each part number (cheapest 10, excluding lots, recertified units, and scam-cheap outliers), plus listings from Amazon, Newegg, and drive resellers found by Claude Opus 5.5 web-search agents. Each price is the median of the new listings; where no new listing exists, it is the median of used or refurbished ones, and the condition column says so. Every listing behind each median is in [price_listings.csv](price_listings.csv). I use the price data to calculate the cost to store 1TB of data for 5 years for each drive, limited to drives with >70% expected 5 year survival, as I want to buy drives that are unlikely to fail on me. Note that these prices could be wrong, some medians rest on one or two listings, and only one drive may be available at the given price.
 
 ```{r prices, echo=FALSE}
-ebay_url <- function(x, text=x){
-  sapply(seq_along(x), function(i) {
-    model = rev(stringi::stri_split_fixed(x[i], ' ')[[1]])[1]
-    sprintf("[%s](https://www.ebay.com/sch/i.html?_from=R40&_nkw=%s&_sacat=0&LH_BIN=1&_sop=15&rt=nc&LH_ItemCondition=1000|1500)", text[i], model)
-  })
+ebay_url <- function(model){
+  part_number <- sub(".* ", "", model)
+  sprintf("[%s](https://www.ebay.com/sch/i.html?_nkw=%s&LH_BIN=1&_sop=15&LH_ItemCondition=1000|1500)", model, part_number)
 }
 
 prices <- data.table::fread('prices.csv')
