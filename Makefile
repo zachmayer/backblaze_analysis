@@ -15,7 +15,7 @@ help:
 	@echo "  help             Display this help message."
 	@echo "  all              Download all data, process it, run the analysis, and knit the report."
 	@echo "  clean            Remove processed files, but keep downloaded zip files."
-	@echo "  install          Install needed R and python packages"
+	@echo "  install          Install needed R packages"
 	@echo "  print_files      Print a list of the files that will be processed, for debugging."
 	@echo "  download_data    Download the zip files from Backblaze."
 	@echo "  unzip_data       Unzip each downloaded zip file and combine it into a single csv file."
@@ -95,12 +95,8 @@ clean:
 install_r:
 	Rscript -e "install.packages(c('data.table', 'survival', 'survminer', 'collapse', 'stringi', 'argparser', 'pbapply', 'fastmatch', 'knitr', 'rmarkdown'), repos='https://cran.rstudio.com/')"
 
-.PHONY: install_py
-install_py:
-	uv sync
-
 .PHONY: install
-install: install_r install_py
+install: install_r
 
 .PHONY: print_files
 print_files:
