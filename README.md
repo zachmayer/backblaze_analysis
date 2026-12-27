@@ -40,13 +40,12 @@ of drive failures, but I don’t like their approach for 2 reasons:
 
 # Results
 
-I chose to order the drives by their expected 5 year survival rate. I
-calculated a 95% confidence interval on the 5-year survival rate, and I
-used that interval to sort the drives. Based on this analysis, the wdc
+I chose to order the drives by the lower bound of a 95% confidence
+interval on their 5-year survival rate. Based on this analysis, the wdc
 hms5c4040ble640 is the most reliable model in our data, with an
-estimated 5-year survival rate that is at least 98.19%. (In other words
-we are 95% confident that at least 98.19% of the wdc hms5c4040ble640’s
-will last at least 5 years).
+estimated 5-year survival rate that is at least 98.19%. (That holds if
+the Cox model below does. Without it, the Kaplan-Meier estimate for the
+same drives is 97.90%.)
 
 Here are the top drives from this analysis, by size. (for example, many
 manufacturers have drives in the 16TB range that are very reliable, but
@@ -77,8 +76,8 @@ Data details:
 - **drive_days** is the total number of days that we’ve observed for
   drives of this model in the sample.
 - **failures** is the number of failures observed so far.
-- **years_97pct** Is the 97th percentile survival time for the drives.
-  97% of the drives will last at least this long.
+- **years_97pct** is the lower bound of the 95% confidence interval of
+  the time that 97% of the drives will outlast.
 - **surv_5yr_lo** is the lower bound of the 95% confidence interval of
   the 5-year survival rate.
 - **surv_5yr** is the 5-year survival rate.
@@ -150,9 +149,9 @@ the condition column says so. Every listing is in
 [price_listings.csv](price_listings.csv); its condition column notes
 special-order and low-stock listings. I use the price data to calculate
 the cost to store 1TB of data for 5 years for each drive, limited to
-drives with \>70% expected 5 year survival, as I want to buy drives that
-are unlikely to fail on me. Note that listings sell out and prices
-change, and some prices rest on one or two listings.
+drives with a lower bound above 70% for 5 year survival, as I want to
+buy drives that are unlikely to fail on me. Note that listings sell out
+and prices change, and some prices rest on one or two listings.
 
 | model | price | condition | capacity_tb | surv_5yr_lower | cost_per_tb | cost_per_tb_5yr |
 |:---|---:|:---|:---|---:|---:|---:|
@@ -207,9 +206,9 @@ change, and some prices rest on one or two listings.
 According to this analysis, the most cost effective new drive is the
 [toshiba
 mg07aca14ta](https://www.aztekcomputers.com/mg07aca14ta-14tb-3-5-sata-hard-drive-toshiba/p),
-which costs \$367.58 and has a 5 year survival rate of 95.0%. This drive
-costs \$27.63 to store 1 TB for 5 years (this price includes the
-probability of failure).
+which costs \$367.58 and has a 5 year survival rate of 95.0% (lower
+bound). This drive costs \$27.63 to store 1 TB for 5 years (this price
+includes the probability of failure).
 
 Again, the price data is probably incorrect, but its still an
 interesting analysis.
