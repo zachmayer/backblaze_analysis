@@ -44,9 +44,12 @@ I chose to order the drives by their expected 5 year survival rate. I
 calculated a 95% confidence interval on the 5-year survival rate, and I
 used that interval to sort the drives. Based on this analysis, the wdc
 hms5c4040ble640 is the most reliable model in our data, with an
-estimated 5-year survival rate that is at least 98.19%. (In other words
-we are 95% confident that at least 98.19% of the wdc hms5c4040ble640’s
-will last at least 5 years).
+estimated 5-year survival rate that is at least 98.19%. (In other words,
+if the Cox model below holds, we are 95% confident that at least 98.19%
+of the wdc hms5c4040ble640’s will last at least 5 years. It holds only
+roughly: the Kaplan-Meier estimate, which doesn’t need it, is 97.90%,
+and for 7 of the 21 models with 1,000+ drives observed for 5 years, the
+two methods’ 95% intervals don’t overlap).
 
 Here are the top drives from this analysis, by size. (for example, many
 manufacturers have drives in the 16TB range that are very reliable, but
