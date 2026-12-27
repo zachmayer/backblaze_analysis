@@ -120,7 +120,7 @@ Each curve ends with the oldest drive we've observed (these are called [Kaplanâ€
 ```{r km_curves, echo=FALSE, warning=FALSE}
 plot_model <- plot_dat[, survival::survfit(survival::Surv(time=days, failed) ~ 1 + capacity_tb)]
 out <- survminer::ggsurvplot(
-  plot_model, data=plot_dat, 
+  plot_model, data=plot_dat, legend.labs = sort(unique(plot_dat$capacity_tb)),
   palette = custom_palette, conf.int = F, legend='top', censor=F,
   xlim=days_to_year * c(0, 5), ylim=c(.90, 1.0), 
   xlab = 'Time (years)', title='Kaplan-Meier Survival Curves',
