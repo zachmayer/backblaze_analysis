@@ -80,8 +80,8 @@ Data details:
 - **drive_days** is the total number of days that we’ve observed for
   drives of this model in the sample.
 - **failures** is the number of failures observed so far.
-- **years_97pct** Is the 97th percentile survival time for the drives.
-  97% of the drives will last at least this long.
+- **years_97pct** is the lower bound of the 95% confidence interval of
+  the time that 97% of the drives will outlast.
 - **surv_5yr_lo** is the lower bound of the 95% confidence interval of
   the 5-year survival rate.
 - **surv_5yr** is the 5-year survival rate.
@@ -210,9 +210,9 @@ change, and some prices rest on one or two listings.
 According to this analysis, the most cost effective new drive is the
 [toshiba
 mg07aca14ta](https://www.aztekcomputers.com/mg07aca14ta-14tb-3-5-sata-hard-drive-toshiba/p),
-which costs \$367.58 and has a 5 year survival rate of 95.0%. This drive
-costs \$27.63 to store 1 TB for 5 years (this price includes the
-probability of failure).
+which costs \$367.58 and has a 5 year survival rate of at least 95.0%.
+This drive costs \$27.63 to store 1 TB for 5 years (this price includes
+the probability of failure).
 
 Again, the price data is probably incorrect, but its still an
 interesting analysis.
