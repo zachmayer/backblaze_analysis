@@ -25,7 +25,7 @@ file_size <- utils:::format.object_size(file.size('results/drive_dates.csv'), 'M
 custom_palette <- c(
   "#1f78b4", "#ff7f00", "#6a3d9a", "#33a02c", "#e31a1c", "#b15928",
   "#a6cee3", "#fdbf6f", "#cab2d6", "#b2df8a", "#fb9a99", "black",
-  "grey10", "grey20", "grey30", "grey40", "grey50"
+  "cyan3", "magenta", "grey30", "grey40", "grey50"
 )
 
 min_unique_drives <- 50
@@ -55,12 +55,9 @@ best_drive_surv = dat[1, sprintf("%1.2f%%", 100*surv_5yr_lower)]
 model_list <- best_drive_by_size[, model]
 plot_dat <- drive_dates[model %in% model_list,]
 
-# Kaplan-Meier 5-year survival, which needs no Cox model, for models with 1,000+ drives observed that long
-km_5yr <- drive_dates[, if (sum(days >= 365.25 * 5) >= 1000) summary(
-  survival::survfit(survival::Surv(days, failed) ~ 1, conf.type='logit'),
-  times=365.25 * 5)[c('surv', 'lower', 'upper')], by='model']
-km_5yr <- merge(km_5yr, dat, by='model')
-n_apart <- km_5yr[, sum(upper < surv_5yr_lower | lower > surv_5yr_upper)]
+# Kaplan-Meier needs no Cox model
+best_drive_km = drive_dates[model == best_drive, sprintf("%1.2f%%", 100*summary(
+  survival::survfit(survival::Surv(days, failed) ~ 1), times=365.25 * 5)$surv)]
 ```
 
 # Data Sources
@@ -70,7 +67,7 @@ I'm buying a hard drive for backups, and I want to buy a drive that's not going 
 2. I want to compute a confidence interval, so I can select a drive where we have enough observations to be very confident in a low failure rate. For example, if I have a model drive that's been observed for one drive for 1 day with 0 failures, I probably don't want to buy it, despite it's zero percent failure rate. I'd rather buy a drive model thats been observed for 100 drives for 1000 days with one failure. [This blog post](https://www.evanmiller.org/how-not-to-sort-by-average-rating.html) has some good details on why confidence intervals are useful for sorting things.    
 
 # Results
-I chose to order the drives by their expected 5 year survival rate. I calculated a 95% confidence interval on the 5-year survival rate, and I used that interval to sort the drives. Based on this analysis, the `r best_drive` is the most reliable model in our data, with an estimated 5-year survival rate that is at least `r best_drive_surv`. (In other words, if the Cox model below holds, we are 95% confident that at least `r best_drive_surv` of the `r best_drive`'s will last at least 5 years. It holds only roughly: the Kaplan-Meier estimate, which doesn't need it, is `r km_5yr[model == best_drive, sprintf("%1.2f%%", 100*surv)]`, and for `r n_apart` of the `r nrow(km_5yr)` models with 1,000+ drives observed for 5 years, the two methods' 95% intervals don't overlap).
+I chose to order the drives by the lower bound of a 95% confidence interval on their 5-year survival rate. Based on this analysis, the `r best_drive` is the most reliable model in our data, with an estimated 5-year survival rate that is at least `r best_drive_surv`. (That holds if the Cox model below does. Without it, the Kaplan-Meier estimate for the same drives is `r best_drive_km`.)
 
 Here are the top drives from this analysis, by size. (for example, many manufacturers have drives in the 16TB range that are very reliable, but I'm only showing the single best model in this size range).
 
@@ -120,7 +117,7 @@ Each curve ends with the oldest drive we've observed (these are called [Kaplanâ€
 ```{r km_curves, echo=FALSE, warning=FALSE}
 plot_model <- plot_dat[, survival::survfit(survival::Surv(time=days, failed) ~ 1 + capacity_tb)]
 out <- survminer::ggsurvplot(
-  plot_model, data=plot_dat, legend.labs = sort(unique(plot_dat$capacity_tb)),
+  plot_model, data=plot_dat, legend.labs = sort(unique(plot_dat$capacity_tb)), legend.title = 'TB',
   palette = custom_palette, conf.int = F, legend='top', censor=F,
   xlim=days_to_year * c(0, 5), ylim=c(.90, 1.0), 
   xlab = 'Time (years)', title='Kaplan-Meier Survival Curves',
@@ -137,7 +134,7 @@ colnames(plot_model$surv) <- best_drive_by_size$capacity_tb
 
 # Actually plot
 out <- survminer::ggsurvplot(
-  plot_model, data=best_drive_by_size,
+  plot_model, data=best_drive_by_size, legend.title = 'TB',
   palette = custom_palette, conf.int = F, legend='top', censor=F,
   xlim=days_to_year * c(0, 5), ylim=c(.90, 1.0), 
   xlab = 'Time (years)', title='Cox Proportional Hazards Survival Curves',
@@ -148,7 +145,7 @@ print(out)
 Note that the curves all have the same shape, but each model has a different slope. Compare this plot to the Kaplan-Meier plot above: The proportional hazards assumption works pretty well, but isn't perfect.
 
 # Cost effectiveness
-[Hard drive prices](prices.csv) come from US listings that were live at the listed price on 2026-12-15: new-condition eBay Buy It Now listings located in the US (cheapest 10 per part number, excluding lots, recertified units, and scam-cheap outliers), plus drive-reseller pages that Claude Opus 5.5 web-search agents opened. Each price is the median listing among the new ones (the cheaper of the two middle listings when the count is even), and the model name links to that listing. Where no new listing exists, the median comes from used or refurbished ones, and the condition column says so. Every listing is in [price_listings.csv](price_listings.csv); its condition column notes special-order and low-stock listings. I use the price data to calculate the cost to store 1TB of data for 5 years for each drive, limited to drives with >70% expected 5 year survival, as I want to buy drives that are unlikely to fail on me. Note that listings sell out and prices change, and some prices rest on one or two listings.
+[Hard drive prices](prices.csv) come from US listings that were live at the listed price on 2026-12-15: new-condition eBay Buy It Now listings located in the US (cheapest 10 per part number, excluding lots, recertified units, and scam-cheap outliers), plus drive-reseller pages that Claude Opus 5.5 web-search agents opened. Each price is the median listing among the new ones (the cheaper of the two middle listings when the count is even), and the model name links to that listing. Where no new listing exists, the median comes from used or refurbished ones, and the condition column says so. Every listing is in [price_listings.csv](price_listings.csv); its condition column notes special-order and low-stock listings. I use the price data to calculate the cost to store 1TB of data for 5 years for each drive, limited to drives with a lower bound above 70% for 5 year survival, as I want to buy drives that are unlikely to fail on me. Note that listings sell out and prices change, and some prices rest on one or two listings.
 
 ```{r prices, echo=FALSE}
 prices <- data.table::fread('prices.csv')
@@ -162,7 +159,7 @@ best_model <- prices[condition == "new",][1,]
 knitr::kable(prices, digits=1)
 ```
 
-According to this analysis, the most cost effective new drive is the `r best_model$model`, which costs $`r best_model$price` and has a 5 year survival rate of at least `r sprintf("%1.1f%%", best_model$surv_5yr_lower)`. This drive costs `r sprintf("$%1.2f", best_model$cost_per_tb_5yr)` to store 1 TB for 5 years (this price includes the probability of failure).
+According to this analysis, the most cost effective new drive is the `r best_model$model`, which costs $`r best_model$price` and has a 5 year survival rate of `r sprintf("%1.1f%%", best_model$surv_5yr_lower)` (lower bound). This drive costs `r sprintf("$%1.2f", best_model$cost_per_tb_5yr)` to store 1 TB for 5 years (this price includes the probability of failure).
 
 Again, the price data is probably incorrect, but its still an interesting analysis.
 
